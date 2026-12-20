@@ -28,6 +28,7 @@
 * [Ava](http://www.heyava.com/). Find experts.
 * [TalkSpace](http://www.talkspace.com/). Talk to a therapist.
 * [Alice](https://couple.me/alice). An artificial intelligence partner. 
+* [yoio](https://yoio.is-a.bot/). Brazilian Android chatbot with no AI or LLM. Rule-based, it learns words from conversation and mounts its replies with the YIO-3 Markov engine. Open source (MIT) at https://github.com/bitchballout/yoio-bot
 
 ### Bots on Telegram, Slack, WeChat and SMS
 * [Telegram bot store] (https://storebot.me/)
